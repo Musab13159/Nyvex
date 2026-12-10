@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "thema-veranda",
+    "name": "Thema Veranda",
+    "description": "Website voor veranda en overkapping op maat.",
+    "category": "Webdesign · Veranda",
+    "preview": "assets/images/portfolio/thema-veranda.png",
+    "technologies": [],
+    "url": "https://themaveranda.nl/",
+    "sections": [
+      {
+        "heading": "Websitepresentatie",
+        "text": "Een sfeervolle website voor veranda en overkapping op maat, met een heldere presentatie van de mogelijkheden."
+      }
+    ]
+  },
+  {
+    "slug": "galvanic-mercer",
+    "name": "Galvanic Mercer",
+    "description": "Websiteconcept voor een elektrotechnisch bedrijf.",
+    "category": "Webdesign · Elektrotechniek",
+    "preview": "assets/images/portfolio/galvanic-mercer.jpg",
+    "technologies": [],
+    "url": "",
+    "sections": [
+      {
+        "heading": "Websitepresentatie",
+        "text": "Een donkere, architecturale websitepresentatie met een opvallende projectvisual en duidelijke contactactie."
+      }
+    ]
+  },
+  {
+    "slug": "aura-boutique",
+    "name": "Aura Boutique",
+    "description": "Websiteconcept voor een interieurontwerpstudio.",
+    "category": "Webdesign · Interieur",
+    "preview": "assets/images/portfolio/aura-boutique.jpg",
+    "technologies": [],
+    "url": "",
+    "sections": [
+      {
+        "heading": "Websitepresentatie",
+        "text": "Een elegante contactpagina met een royaal formulier en een beeldvullende interieurpresentatie."
+      }
+    ]
+  },
+  {
+    "slug": "lithos-metrica",
+    "name": "Lithos Metrica",
+    "description": "Websiteconcept voor een 3D-printbedrijf.",
+    "category": "Webdesign · 3D-printing",
+    "preview": "assets/images/portfolio/lithos-metrica.jpg",
+    "technologies": [],
+    "url": "",
+    "sections": [
+      {
+        "heading": "Websitepresentatie",
+        "text": "Een ruimtelijke compositie met warme beige kleurvlakken, productbeeld en heldere navigatie."
+      }
+    ]
+  }
+]
